@@ -1,0 +1,8 @@
+# BANSHEE no tiene dependencias de Python externas.
+# Solo Python 3.10+ estándar.
+# Se ejecuta directamente en la máquina objetivo Linux.
+#
+# Herramientas opcionales que potencian BANSHEE si están instaladas:
+# - linux-exploit-suggester (detección automática de kernel exploits)
+# - pspy64 (detección de cron jobs ocultos)
+# - getcap (normalmente incluido en linux-capabilities)
